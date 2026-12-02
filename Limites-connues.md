@@ -17,7 +17,7 @@ Ce que DocSense ne fait pas encore, ou ce qui n'est pas prouvé.
 - Dépendance à une API externe (Gemini ou Mistral) pour la génération, avec des quotas gratuits qui peuvent renvoyer des erreurs 429.
 
 ## Déploiement
-- Le Dockerfile n'a pas été testé de bout en bout.
+- Le build Docker est testé en CI (l'application démarre et répond), mais pas avec de vrais documents ni une vraie clé.
 
 ## Pistes (non faites)
 - Évaluer sur plusieurs entreprises et plusieurs années, avec un juge différent du générateur.
