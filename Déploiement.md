@@ -22,7 +22,7 @@ Python 3.11 est la version testée.
 cp .env.example .env            # renseigner la clé
 docker compose up
 ```
-Le dossier `data/` est monté en volume : les PDF et les index survivent à un redémarrage. Le Dockerfile et le docker-compose.yml sont dans le dépôt ; le build n'a pas encore été testé de bout en bout, à vérifier avant de s'y fier.
+Le dossier `data/` est monté en volume : les PDF et les index survivent à un redémarrage. Le Dockerfile et le docker-compose.yml sont dans le dépôt ; le build est testé par GitHub Actions à chaque modification du Dockerfile (image construite, conteneur lancé, application qui répond ; testé le 2 déc. 2026).
 
 ## Choisir son fournisseur d'API
 Tout se règle dans `.env` (le fichier `.env.example` contient les configurations prêtes à décommenter) :
